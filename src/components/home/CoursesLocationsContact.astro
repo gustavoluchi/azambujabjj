@@ -4,7 +4,7 @@ import guilherme from "@/assets/reference/guilherme-rodrigues.jpg";
 import ramiro from "@/assets/reference/ramiro-barcos.jpg";
 import { Image } from "astro:assets";
 import SectionHeading from "@/components/site/SectionHeading.astro";
-import { bookingUrl, contact, courses, coursesBlack } from "@/data/site";
+import { bookingUrl, contact, courses } from "@/data/site";
 ---
 
 <section class="section section--light" id="cursos">
@@ -12,28 +12,8 @@ import { bookingUrl, contact, courses, coursesBlack } from "@/data/site";
     <SectionHeading
       eyebrow="Cursos online"
       title="Aprofunde o Sistema Progressivo em qualquer lugar"
-      description="Conteúdo oficial da SBA, no seu ritmo, com acesso vitalício e 100% online pela Hotmart."
+      description="Conteúdo oficial da SBA, no seu ritmo e 100% online pela Hotmart."
     />
-    {
-      coursesBlack.ativo && (
-        <div class="plan-banner" data-reveal>
-          <div>
-            <p style="margin: 0 0 0.35rem; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase">
-              {coursesBlack.aviso}
-            </p>
-            <h3>{coursesBlack.titulo}</h3>
-            <p>{coursesBlack.texto}</p>
-          </div>
-          <a
-            class="button button--dark"
-            href={coursesBlack.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-umami-event="black-november-aula-gratuita">{coursesBlack.cta}</a
-          >
-        </div>
-      )
-    }
     <div class="three-grid" data-reveal>
       {
         courses.map((course) => (
@@ -43,32 +23,24 @@ import { bookingUrl, contact, courses, coursesBlack } from "@/data/site";
               <h3>{course.title}</h3>
               <p class="subtitle">{course.subtitle}</p>
               <p>{course.description}</p>
-              {coursesBlack.ativo ? (
-                <p style="margin-top: auto; padding-top: 1rem; color: var(--navy); font-weight: 800">
-                  {coursesBlack.noCard}
-                </p>
-              ) : (
+              <div class="price">
                 <>
-                  <div class="price">
-                  <>
-                    <s>{course.oldPrice}</s>
-                    <strong>{course.price}</strong>
-                    <span>{course.installments}</span>
-                  </>
-                </div>
-                <div class="course-actions">
-                  <a
-                    class="button button--primary"
-                    href={course.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-umami-event="comprar-curso"
-                  >
-                    {course.cta}
-                  </a>
-                </div>
+                  <s>{course.oldPrice}</s>
+                  <strong>{course.price}</strong>
+                  <span>{course.installments}</span>
                 </>
-              )}
+              </div>
+              <div class="course-actions">
+                <a
+                  class="button button--primary"
+                  href={course.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-umami-event="comprar-curso"
+                >
+                  {course.cta}
+                </a>
+              </div>
             </>
           </article>
         ))
