@@ -191,46 +191,18 @@ export const plataformaAZ = {
   href: "https://go.hotmart.com/Q74306064E",
 } as const;
 
-// Black November da escola (Direção, 19/11/2026): 50% na primeira mensalidade
-// do plano recorrente, para matrícula de 23 a 28/11/2026. A faixa do topo da
-// página inicial aparece sozinha entre inicio e fim (horário de Brasília) e
-// some depois. Desde 20/11 ela já aparece, avisando as datas, porque os
-// anúncios começaram antes da oferta. Para desligar antes, trocar ativo
-// para false.
-export const blackNovemberEscola = {
-  ativo: true,
-  inicio: "2026-11-20T00:00:00-03:00",
-  fim: "2026-11-28T23:59:59-03:00",
-  titulo: "Black November",
-  texto: "50% na primeira mensalidade, matrículas de 23 a 28/11",
-} as const;
-
-// Black November da SBA: enquanto ativo for true, os cursos aparecem sem preço
-// e sem botão de compra (as vendas na Hotmart estão suspensas até a abertura).
-// Na abertura, trocar ativo para false e os cards voltam como antes.
-export const coursesBlack = {
-  ativo: true,
-  aviso: "Em novembro, A Didática e os Guias Visuais ficam fechados para venda",
-  titulo: "Black November vem aí",
-  texto:
-    "Os cursos voltam com condição especial, enquanto isso assista à aula gratuita do Sistema Progressivo de Jiu-Jitsu.",
-  cta: "Assistir à aula gratuita",
-  href: "https://aulagratuita.sbajj.com",
-  noCard: "Volta na Black November",
-} as const;
-
 export const courses: Course[] = [
   {
     tag: "Imersão completa",
     title: "A Didática",
     subtitle: "Imersão no Sistema Progressivo de Jiu-Jitsu",
     description:
-      "118 vídeos exclusivos para professores, faixas pretas, graduados e iniciantes, do básico ao avançado, com acesso vitalício.",
+      "118 vídeos exclusivos para professores, faixas pretas, graduados e iniciantes, do básico ao avançado, com 1 ano de acesso.",
     oldPrice: "R$ 497,00",
-    price: "R$ 297,00 à vista",
-    installments: "ou 10x de R$ 35,69",
-    href: "https://pay.hotmart.com/W102120628U",
-    cta: "Quero começar a imersão",
+    price: "R$ 297,00 à vista por ano",
+    installments: "ou 12x de R$ 30,72",
+    href: "https://sbajj.com/didatica/",
+    cta: "Quero assinar A Didática",
   },
   {
     tag: "Guia Visual",
@@ -240,7 +212,7 @@ export const courses: Course[] = [
       "218 técnicas entre fundamentos, autodefesa em pé e no solo, projeções, escapadas e passagem de guarda. 12 vídeos demonstrativos e 2 aulas bônus.",
     oldPrice: "R$ 997,00",
     price: "R$ 597,00 à vista",
-    installments: "ou 10x de R$ 69,59",
+    installments: "ou 10x de R$ 71,75",
     href: "https://pay.hotmart.com/W55765688P",
     cta: "Quero o Guia Visual I",
   },
@@ -252,7 +224,7 @@ export const courses: Course[] = [
       "Guarda fechada, aberta, gancho por fora, sentada, borboleta, aranha, laço, de ganchos e guarda X. 11 vídeos demonstrativos e 1 aula bônus.",
     oldPrice: "R$ 917,00",
     price: "R$ 517,00 à vista",
-    installments: "ou 10x de R$ 60,27",
+    installments: "ou 10x de R$ 62,13",
     href: "https://pay.hotmart.com/J73402202I",
     cta: "Quero o Guia Visual II",
   },
