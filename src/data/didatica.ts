@@ -1,4 +1,4 @@
-export const didaticaPurchaseUrl = "https://pay.hotmart.com/W102120628U";
+export const didaticaPurchaseUrl = "https://sbajj.com/didatica/";
 
 export const modules = [
   "0.1 – Introdução para Professores",
@@ -167,7 +167,7 @@ export const faqs: ReadonlyArray<{
   },
   {
     question: "Até quando terei acesso?",
-    answer: "O acesso é vitalício para você estudar no seu ritmo.",
+    answer: "O acesso vale por 1 ano, para você estudar no seu ritmo.",
   },
   {
     question: "Posso acessar de qualquer dispositivo?",
@@ -189,7 +189,7 @@ export const faqs: ReadonlyArray<{
 ];
 
 export const guaranteeDetails = [
-  "Acesso vitalício aos 118 vídeos",
+  "1 ano de acesso aos 118 vídeos",
   "Garantia de 7 dias",
   "Pagamento seguro pela Hotmart",
   "Acesso em qualquer dispositivo conectado",
